@@ -30,6 +30,7 @@ El camino seguro es un kit gratis de INEMA con 5 pasos para afrontar los próxim
 | 2. Fuera de línea | Dinero en efectivo para algunos días, papel, información sin conexión, comida sin depender de la app | [passos/2-fora-do-online.md](passos/2-fora-do-online.md) |
 | 2b. Comunicarse sin red | Celular con al menos una carga, radio AM/FM a pilas, walkie-talkie de uso libre, Radio del Ciudadano y radioaficionado (licencia de Anatel) | [passos/2b-comunicar-sem-rede.md](passos/2b-comunicar-sem-rede.md) |
 | 2c. Desplazamiento | Tanque nunca por debajo de la mitad, reserva segura, kit del auto, dos rutas, sin auto | [passos/2c-deslocamento.md](passos/2c-deslocamento.md) |
+| 2d. Casa sin conexión 72 h | Hoja para imprimir: efectivo y papel, agua y luz, la palabra secreta de la familia y la prueba de 10 minutos | [passos/2d-casa-offline-72h.md](passos/2d-casa-offline-72h.md) · [imprimir](https://inematds.github.io/caminho-seguro/guia/es/folha-casa-offline.html) |
 | 3. Digital | La estafa después de la filtración, verificación en dos pasos mediante una aplicación, Registrato | [passos/3-digital.md](passos/3-digital.md) |
 | 4. Salud y personas | Medicamentos de reserva, acuerdo familiar, vecinos, alerta 40199 | [passos/4-saude-e-pessoas.md](passos/4-saude-e-pessoas.md) |
 | 5. Trabajo | Certificado de tu nivel de IA, la próxima tarea para la IA, inema.club gratis | [passos/5-trabalho-ia.md](passos/5-trabalho-ia.md) |
