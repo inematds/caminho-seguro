@@ -20,6 +20,8 @@ O caminho seguro é um kit grátis do INEMA com 5 passos para atravessar os pró
 
 🎬 Vídeo (lives3): https://www.youtube.com/watch?v=4iFMGw9YwhE · Short: https://youtube.com/shorts/zKYDYleamvU
 
+🎬 Vídeo (lives3, casa offline 72 horas): https://www.youtube.com/watch?v=iXU6lNR_2Xo
+
 ## Os 5 passos
 
 | Passo | O que é | Arquivo |

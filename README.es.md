@@ -20,6 +20,8 @@ El camino seguro es un kit gratis de INEMA con 5 pasos para afrontar los próxim
 
 🎬 Video (lives3): https://www.youtube.com/watch?v=4iFMGw9YwhE · Short: https://youtube.com/shorts/zKYDYleamvU
 
+🎬 Video (lives3, 72 horas sin conexión en casa, en portugués): https://www.youtube.com/watch?v=iXU6lNR_2Xo
+
 
 ## Los 5 pasos
 

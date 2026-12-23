@@ -19,6 +19,8 @@ Caminho Seguro is a free INEMA kit with 5 steps to get through the coming years 
 
 🎬 Video (lives3): https://www.youtube.com/watch?v=4iFMGw9YwhE · Short: https://youtube.com/shorts/zKYDYleamvU
 
+🎬 Video (lives3, 72 hours offline at home, in Portuguese): https://www.youtube.com/watch?v=iXU6lNR_2Xo
+
 
 ## The 5 steps
 
